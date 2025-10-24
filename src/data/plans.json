@@ -1,0 +1,72 @@
+[
+  {
+    "id": "plan-monthly",
+    "name": "Monthly Access",
+    "duration": "1 Month",
+    "price": 15.99,
+    "features": [
+      "15,000+ Live Channels",
+      "50,000+ Movies & Series (VOD)",
+      "Anti-Freeze Servers",
+      "24/7 Support",
+      "Multi-Device Support"
+    ],
+    "channelCount": "15,000+",
+    "supportedDevices": "All Devices",
+    "description": "Experience premium streaming for a month."
+  },
+  {
+    "id": "plan-3months",
+    "name": "3 Months Access",
+    "duration": "3 Months",
+    "price": 39.99,
+    "features": [
+      "15,000+ Live Channels",
+      "50,000+ Movies & Series (VOD)",
+      "Anti-Freeze Servers",
+      "24/7 Support",
+      "Multi-Device Support",
+      "Save 15%"
+    ],
+    "channelCount": "15,000+",
+    "supportedDevices": "All Devices",
+    "description": "Extended access with great savings."
+  },
+  {
+    "id": "plan-6months",
+    "name": "6 Months Access",
+    "duration": "6 Months",
+    "price": 69.99,
+    "features": [
+      "15,000+ Live Channels",
+      "50,000+ Movies & Series (VOD)",
+      "Anti-Freeze Servers",
+      "24/7 Support",
+      "Multi-Device Support",
+      "Save 25%",
+      "Priority Support"
+    ],
+    "channelCount": "15,000+",
+    "supportedDevices": "All Devices",
+    "description": "Half-year streaming at an unbeatable price."
+  },
+  {
+    "id": "plan-12months",
+    "name": "Annual Access",
+    "duration": "12 Months",
+    "price": 119.99,
+    "features": [
+      "15,000+ Live Channels",
+      "50,000+ Movies & Series (VOD)",
+      "Anti-Freeze Servers",
+      "24/7 Support",
+      "Multi-Device Support",
+      "Save 35%",
+      "Premium Support",
+      "Exclusive Content"
+    ],
+    "channelCount": "15,000+",
+    "supportedDevices": "All Devices",
+    "description": "Full year of unlimited premium entertainment."
+  }
+]
